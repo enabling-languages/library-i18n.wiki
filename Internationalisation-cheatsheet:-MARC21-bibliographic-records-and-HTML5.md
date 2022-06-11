@@ -37,7 +37,7 @@
         </tr>
         <tr>
             <td>Identify scripts</td>
-            <td>[880$6](https://www.loc.gov/marc/bibliographic/ecbdcntf.html) linkage subfields can contain script identification codes. <br>For MARC-8 this is limited to Arabic, Latin, Han ideographs, Cyrillic, Greek, and Hebrew, refer to the MARC21 documentation. In UTF-8 encoded MARC21 records, you can use the ISO 15924 4-alpha or 3-digit script codes.</td>
+            <td><a href="https://www.loc.gov/marc/bibliographic/ecbdcntf.html">880$6</a> linkage subfields can contain script identification codes. <br>For MARC-8 this is limited to Arabic, Latin, Han ideographs, Cyrillic, Greek, and Hebrew, refer to the MARC21 documentation. In UTF-8 encoded MARC21 records, you can use the ISO 15924 4-alpha or 3-digit script codes.</td>
             <td>Script subtag used in BCP 47 language tag, if language subtag does not have suppress script field.</td>
         </tr>
     </tbody>
