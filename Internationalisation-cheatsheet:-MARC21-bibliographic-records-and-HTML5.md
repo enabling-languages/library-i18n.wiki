@@ -35,14 +35,14 @@
             <td><a href="https://www.loc.gov/marc/bibliographic/ecbdcntf.html">880$6</a> linkage subfield can include an orientation code to indicate direction. LTR is default and no code is added. Orientation code for RTL is <code>r</code>. The orientation code is used with and follows the script identification code.<br>In Unicode records, <a href="https://help.oclc.org/Metadata_Services/Connexion/Connexion_client_3_0/International_cataloging/Input_methods_for_languages_that_use_non-Latin_scripts/Catalog_using_Arabic_scripts?sl=en#Use_Unicode_formatting_characters_to_control_bidirectional_data">Unicode formatting characters</a> can be used to provide finer control for bidirectional strings.</td>
             <td>Use <code>dir</code> attribute on relevant elements<br>Valid values: <code>ltr</code>, <code>rtl</code> or <code>auto</code>.<br> If directional formatting characters are in the string, they should be replaced with the correct HTML5 markup.</td>
         </tr>
+        <tr>
+            <td>Identify scripts</td>
+            <td>[880$6](https://www.loc.gov/marc/bibliographic/ecbdcntf.html) linkage subfields can contain script identification codes. <br>For MARC-8 this is limited to Arabic, Latin, Han ideographs, Cyrillic, Greek, and Hebrew, refer to the MARC21 documentation. In UTF-8 encoded MARC21 records, you can use the ISO 15924 4-alpha or 3-digit script codes.</td>
+            <td>Script subtag used in BCP 47 language tag, if language subtag does not have suppress script field.</td>
+        </tr>
     </tbody>
 </table>
 
-N.B. It may be necessary to add the script subtag to the language subtag in order to create the correct BCP-47 language tag.
-
-[880$6](https://www.loc.gov/marc/bibliographic/ecbdcntf.html) linkage subfields can contain script identification codes.
-
-For MARC-8 this is limited to Arabic, Latin, Han ideographs, Cyrillic, Greek, and Hebrew, refer to the MARC21 documentation. In UTF-8 encoded MARC21 records, you can use the ISO 15924 4-alpha or 3-digit script codes.
 
 ## Resources
 
