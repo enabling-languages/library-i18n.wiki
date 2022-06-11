@@ -1,7 +1,5 @@
 ## Resources
 
-### MARC21 encoding model
-
 ### Cataloguing manuals
 
 * [Arabic Cataloging Manual](https://sites.google.com/princeton.edu/mela-conc/cataloging-manuals/arabic)
@@ -14,3 +12,5 @@
 * [Urdu Cataloging Manual](https://sites.google.com/princeton.edu/mela-conc/cataloging-manuals/langs/Urdu)
 
 ### Linked data
+
+### MARC21 encoding model
