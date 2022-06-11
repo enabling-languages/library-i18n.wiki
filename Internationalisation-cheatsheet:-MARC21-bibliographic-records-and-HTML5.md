@@ -1,0 +1,60 @@
+<table>
+    <thead>
+        <tr>
+            <th>Task</th>
+            <th>MARC21</th>
+            <th>HTML5</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Declare encoding</td>
+            <td><a href="https://www.loc.gov/marc/bibliographic/bdleader.html">Leader positon 09</a></td>
+            <td><code>&lt;meta charset="UTF-8"&gt;</code></td>
+        </tr>
+         <tr>
+            <td>User interface language</td>
+            <td>-</td>
+            <td><code>&lt;html lang="en"&gt;</code><br>Use BCP-47 language tag</td>
+        </tr>
+         <tr>
+            <td rowspan=2>Cataloguing language</td>
+            <td rowspan=2><a href="https://www.loc.gov/marc/bibliographic/bd040.html">040$b</a> <br>Use ISO 639-2/B</td>
+            <td>If cataloguing language is also the UI language: <code>&lt;html lang="en"&gt;</code><br>Use BCP-47 language tag</td>
+        </tr>
+         <tr>
+            <td>If catalogue language is <strong>not</strong> the UI language: add the <code>lang</code> attribute to the relevant elements<br>Use BCP-47 language tag</td>
+        </tr>
+         <tr>
+            <td>Language of resource</td>
+            <td>Use <a href="https://www.loc.gov/marc/bibliographic/bd008.html">008 positions 35-37</a> and <a href="https://www.loc.gov/marc/bibliographic/bd041.html">041</a> as specified in MARC21 documentation. <br>Default language tagging schema is ISO 639-2/B. Alternative schemas can be specified and used.</td>
+            <td>Add the <code>lang</code> to the relevant elements<br>Use BCP-47 language tag</td>
+        </tr>
+         <tr>
+            <td>Text direction</td>
+            <td><a href="https://www.loc.gov/marc/bibliographic/ecbdcntf.html">880$6</a> linkage subfield can include an orientation code to indicate direction. LTR is default and no ocde is added. Orientation code for RTL is <code>r</code>. Orientation code is used with and follows the script indentification code.<br>In Unicode records, <a href="https://www.w3.org/International/questions/qa-bidi-unicode-controls">Unicode formatting characters</a> can be used to provide finer control for bidirectional strings.</td>
+            <td>Use <code>dir</code> on relevant elements<br>Valid values: <code>ltr</code>, <code>rtl</code> or <code>auto</code>.<br> If directional formatting characters are in the string, they should be replaced witht he correct HTML5 markup.</td>
+        </tr>
+    </tbody>
+</table>
+
+N.B. It may be necessary to add the script subtag to the language subtag in order to create the correct BCP-47 language tag.
+
+[880$6](https://www.loc.gov/marc/bibliographic/ecbdcntf.html) linkage subfields can contain script identification codes.
+
+For MARC-8 this is limited to Arabic, Latin, Han ideographs, Cyrillic, Greek, and Hebrew, refer to the MARC21 documentation. In UTF-8 encoded MARC21 record you can use  ISO 15924 4-alpha or 3-digit script codes.
+
+## Resources
+
+* [BCP 47](https://tools.ietf.org/search/bcp47) (Tags for Identifying Languages) (IANA)
+* [BCP 46 language subtag registry](https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry) (IANA)
+* [BCP47 language subtag lookup](https://r12a.github.io/app-subtags/)
+* [Character pickers](https://r12a.github.io/pickers/)
+* [Guidelines for contributing non-Latin script bibliographic records to WorldCat](https://help.oclc.org/Metadata_Services/Connexion/Connexion_client_3_0/International_cataloging/Get_started/20Guidelines_for_contributing_non_Latin_script_bibliographic_records_to_WorldCat#How_the_client_manages_non-Latin_script_data_in_bibliographic_records) (OCLC)
+* [ISO 15924 Registration Authority](https://www.unicode.org/iso15924/)  (Unicode)
+* [ISO 639-2 Registration Authority](https://www.loc.gov/standards/iso639-2/)  (LC)
+* MARC21 [multiscript records](https://www.loc.gov/marc/bibliographic/ecbdmulti.html) (LC)
+* [Uniview](https://r12a.github.io/uniview/)
+* [W3C internationalization checker](https://validator.w3.org/i18n-checker/)
+* [W3C internationalization working group](https://www.w3.org/blog/international/), start with [Getting Started with Internationalization](https://www.w3.org/International/i18n-drafts/getting-started/index.html)
+* [Work with international records](https://help.oclc.org/Metadata_Services/Connexion/Connexion_client_3_0/International_cataloging/Work_with_international_records) (OCLC)
