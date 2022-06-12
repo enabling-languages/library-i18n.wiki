@@ -58,3 +58,7 @@
 * [W3C internationalization checker](https://validator.w3.org/i18n-checker/)
 * [W3C internationalization working group](https://www.w3.org/blog/international/), start with [Getting Started with Internationalization](https://www.w3.org/International/i18n-drafts/getting-started/index.html)
 * [Work with international records](https://help.oclc.org/Metadata_Services/Connexion/Connexion_client_3_0/International_cataloging/Work_with_international_records) (OCLC)
+
+
+© 2022 Enabling Languages<br>
+<a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/80x15.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License</a>.
