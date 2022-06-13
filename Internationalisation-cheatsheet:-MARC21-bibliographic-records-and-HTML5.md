@@ -9,7 +9,7 @@
     <tbody>
         <tr>
             <td><p>Declare encoding</p></td>
-            <td><p><a href="https://www.loc.gov/marc/bibliographic/bdleader.html">Leader position 09</a></p></td>
+            <td><p><a href="https://www.loc.gov/marc/bibliographic/bdleader.html">Leader position 09</a></p><p>[space] = MARC-8; __a__ = UTF-8</p></td>
             <td><code>&lt;meta charset="UTF-8"&gt;</code></td>
         </tr>
          <tr>
