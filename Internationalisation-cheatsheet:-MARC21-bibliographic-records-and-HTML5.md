@@ -33,7 +33,7 @@
         <tr>
             <td><p>For fields containing romanised data, use the <code>008 (35-37)</code> and/or <code>041</code> to construct a BCP47 language tag using the T extension.</p>
             <p><code>lang_subtag-Latn-t-lang_subtag-script_subtag-m0-alaloc-YEAR</code></p>
-            <p>N.B. There is no data available in the MARC record to indicate the version of the relevant romanisation table has been used.</p>
+            <p>N.B. There is no data available in the MARC record to indicate the version of the relevant romanisation table that has been used.</p>
         </tr>
          <tr>
             <td><p>Text direction</p></td>
