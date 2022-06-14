@@ -26,9 +26,14 @@
             <td><p>If catalogue language is <strong>not</strong> the UI language: add the <code>lang</code> attribute to the relevant elements</p><p>Use BCP-47 language tag</p></td>
         </tr>
          <tr>
-            <td><p>Language of resource</p></td>
-            <td><p>Use <a href="https://www.loc.gov/marc/bibliographic/bd008.html">008 positions 35-37</a> and <a href="https://www.loc.gov/marc/bibliographic/bd041.html">041</a> as specified in MARC21 documentation. </p><p>Default language tagging schema is ISO 639-2/B. Alternative schemas can be specified and used.<p></td>
+            <td rowspan=2><p>Language of resource</p></td>
+            <td rowspan=2><p>Use <a href="https://www.loc.gov/marc/bibliographic/bd008.html">008 positions 35-37</a> and <a href="https://www.loc.gov/marc/bibliographic/bd041.html">041</a> as specified in MARC21 documentation. </p><p>Default language tagging schema is ISO 639-2/B. Alternative schemas can be specified and used.<p></td>
             <td><p>Add the <code>lang</code> attribute to the relevant elements</p><p>Use BCP-47 language tag</p></td>
+        </tr>
+        <tr>
+            <td><p>For fields containing romanised data, use the <code>008 (35-37)</code> and/or <code>041</code> to construct a BCP47 language tag using the T extension.</p>
+            <p><code>lang_subtag-Latn-t-lang_subtag-script_subtag-m0-alaloc-YEAR</code></p>
+            <p>N.B. There is no data available in the MARC record to indicate the version of the relevant romanisation table has been used.</p>
         </tr>
          <tr>
             <td><p>Text direction</p></td>
