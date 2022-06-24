@@ -37,13 +37,13 @@ I was curious about the divergent practice. There is limited information publish
 
 The relevant section of the 1997 romanisation table:
 
-<img src="img/lao-1997-1.png" alt="Segment of Lao Romanization table 1997" style="margin-left:auto; margin-right:auto; border: 2px solid black"/>
+<img src="https://raw.githubusercontent.com/enabling-languages/library-i18n/main/documents/img/lao-1997-1.png" alt="Segment of Lao Romanization table 1997" style="margin-left:auto; margin-right:auto; border: 2px solid black"/>
 
 The table uses ǫ (LATIN SMALL LETTER O WITH OGONEK) and ǭ (LATIN SMALL LETTER O WITH OGONEK AND MACRON) for Lao romanisation.
 
 The 1997 also includes a table giving the MARC-8 byte sequences of extended Latin characters and combining diacritics. The relevant selection is:
 
-<img src="img/lao-1997-2.png" alt="Segment of Lao Romanization table 1997; special charcaters" style="margin-left:auto; margin-right:auto; border: 2px solid black"/>
+<img src="https://raw.githubusercontent.com/enabling-languages/library-i18n/main/documents/img/lao-1997-2.png" alt="Segment of Lao Romanization table 1997; special charcaters" style="margin-left:auto; margin-right:auto; border: 2px solid black"/>
 
 While the table uses `F1`, the MARC-8 special characters table indicates that `F8` should be used.
 
@@ -53,7 +53,7 @@ MARC-8 ANSEL `F8` (RIGHT CEDILLA) byte equates to the Unicode codepoint `031C` (
 
 The relevant section of the 2012 romanisation table:
 
-<img src="img/lao-2012-1.png" alt="Segment of Lao Romanization table 2012" style="margin-left:auto; margin-right:auto; border: 2px solid black"/>
+<img src="https://raw.githubusercontent.com/enabling-languages/library-i18n/main/documents/img/lao-2012-1.png" alt="Segment of Lao Romanization table 2012" style="margin-left:auto; margin-right:auto; border: 2px solid black"/>
 
 Likewise, the 2012 table uses ǫ (LATIN SMALL LETTER O WITH OGONEK) and ǭ (LATIN SMALL LETTER O WITH OGONEK AND MACRON) for Lao romanisation.
 
