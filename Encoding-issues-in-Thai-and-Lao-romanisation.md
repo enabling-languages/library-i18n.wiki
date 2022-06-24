@@ -3,12 +3,19 @@
 Recently, I have been spending more and more time working with Lao and Thai bibliographic records. While exploring the data, it became apparent that there were divergent cataloguing practices relating to the Thai and Lao vowels that were romanised using either ǫ (o with ogonek) or o̜ (o with combining Left Half Ring below):
 
 <table>
+<thead>
 <tr style="font-family: 'Bibliotheca LCG', 'Noto Sans'; font-size: 2.5em; text-align: center;">
-    <td colspan="2">ǫ</td>
-    <td colspan="2">ǭ</td>
-    <td colspan="2">o̜</td>
-    <td colspan="2">ō̜</td>
+    <th colspan="4">2012 table</th>
+    <th colspan="4">1997 table</th>
 </tr>
+<tr style="font-family: 'Bibliotheca LCG', 'Noto Sans'; font-size: 2.5em; text-align: center;">
+    <th colspan="2">ǫ</th>
+    <th colspan="2">ǭ</th>
+    <th colspan="2">o̜</th>
+    <th colspan="2">ō̜</th>
+</tr>
+</thead>
+<tbody>
 <tr>
     <td>NFC</td>
     <td>NFD</td>
@@ -29,6 +36,7 @@ Recently, I have been spending more and more time working with Lao and Thai bibl
     <td>U+014D U+031C</td>
     <td>U+006F U+031C U+0304</td>
 </tr>
+</tbody>
 </table>
 
 I was curious about the divergent practice. There is limited information published about the history of the ALA-LC Romanisation tables.
