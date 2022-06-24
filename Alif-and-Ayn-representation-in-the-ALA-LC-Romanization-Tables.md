@@ -5,9 +5,9 @@ The code-table for [Extended Latin (ANSEL)](https://memory.loc.gov/diglib/codeta
 |2E	     |AE           |02BC |CABC   |ʼ     |    |ALIF / MODIFIER LETTER APOSTROPHE  |  |  |
 |30	     |B0           |02BB |CABB   |ʻ     |    |AYN / MODIFIER LETTER TURNED COMMA  |  |  |
 
-The MARC-8 to Unicode tables provide both the MARC-8 (ANSEL) character name and the corresponding unicode name. _Alif_ and _ayn_ are the corresponding MARC-8 (ANSEL) character names under discussion.
+The MARC-8 to Unicode tables provide both the MARC-8 (ANSEL) character name and the corresponding Unicode name. _Alif_ and _ayn_ are the corresponding MARC-8 (ANSEL) character names under discussion.
 
-[Proposal 2005-05](https://www.loc.gov/marc/marbi/2005/2005-05.html) changed the mapping of MARC-8 to Unicode codepoints for _alif_ from U+02BE (MODIFIER LETTER RIGHT HALF RING) to U+02BC (MODIFIER LETTER APOSTROPHE). The existing mapping table on the Library of Congress website, reflects this change.
+[Proposal 2005-05](https://www.loc.gov/marc/marbi/2005/2005-05.html) changed the mapping of MARC-8 to Unicode codepoints for _alif_ from U+02BE (MODIFIER LETTER RIGHT HALF RING) to U+02BC (MODIFIER LETTER APOSTROPHE). The existing mapping table on the Library of Congress website reflects this change.
 
 Unicode's [Spacing Modifier Letters](https://unicode.org/charts/PDF/U02B0.pdf) contains the following data for U+02BB and U+02BC:
 
@@ -56,11 +56,11 @@ The post-1997 tables do not indicate which codepoints to use.
 
 ## Alif
 
-In the 1997 edition of the romanisation tables, Latin _alif_ was represented by the MARC-8 byte sequence `AE`. The equivalent Unicode codepoint was U+02BE (MODIFIER LETTER RIGHT HALF RING), but was updated to U+02BC (MODIFIER LETTER APOSTROPHE) in 2005.
+In the 1997 edition of the romanisation tables, Latin _alif_ was represented by the MARC-8 byte sequence `AE`. The equivalent Unicode codepoint was U+02BE (MODIFIER LETTER RIGHT HALF RING) but was updated to U+02BC (MODIFIER LETTER APOSTROPHE) in 2005.
 
-1997 tables that use _alif_: Amharic, Arabic, Azerbaijani, Burmese, Hebrew and Yiddish, Kashmiri, Khmer, Korean, Kurdish, Moplah (Arabi Malayalam), Non-Slavic Cyrillic, Ottoman Turkish, Persian, Pashto, Tigiinya, Urdu.
+1997 tables that use _alif_: Amharic, Arabic, Azerbaijani, Burmese, Hebrew and Yiddish, Kashmiri, Khmer, Korean, Kurdish, Moplah (Arabi Malayalam), Non-Slavic Cyrillic, Ottoman Turkish, Persian, Pashto, Tigrinya, Urdu.
 
-A closed [Sinopia issue](https://github.com/LD4P/sinopia_editor/issues/2526#issuecomment-700253842) indicates some confusion on correct character to use.
+A closed [Sinopia issue](https://github.com/LD4P/sinopia_editor/issues/2526#issuecomment-700253842) indicates some confusion on the correct character to use.
 
 ## Ayn
 
@@ -68,4 +68,7 @@ _Ayn_ was represented in the 1997 tables by the MARC-8 byte sequence `B0`. The e
 
 1997 tables that use _ayn_: Amharic, Arabic, Armenian, Azerbaijani, Balinese, Burmese, Divehi, Georgian, Hebrew and Yiddish, Kashmiri, Khmer, Korean, Kurdish, Lao, Lepcha, Moplah (Arabi Malayalam), Non-Slavic Cyrillic, Ottoman Turkish, Persian, Pashto, Sindhi, Thai, Tigrinya, Urdu
 
-A closed [Sinopia issue](https://github.com/LD4P/sinopia_editor/issues/2526#issuecomment-700257257) indicates some confusion on correct character to use.
+A closed [Sinopia issue](https://github.com/LD4P/sinopia_editor/issues/2526#issuecomment-700257257) indicates some confusion on the correct character to use.
+
+© 2022 Enabling Languages<br>
+<a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/80x15.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License</a>.
