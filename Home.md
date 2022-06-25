@@ -1,7 +1,7 @@
 ## Internationalisation issues
 
 * [I18n cheathseet](https://github.com/enabling-languages/library-i18n/wiki/Internationalisation-cheatsheet:-MARC21-bibliographic-records-and-HTML5)
-* [Unicode normalisation and MARC21](https://github.com/enabling-languages/library-i18n/blob/main/notebooks/normalization.ipynb)
+* [Unicode normalisation and MARC21](https://github.com/enabling-languages/library-i18n/blob/main/notebooks/normalization.ipynb) (Under development)
 
 
 ## Unpacking romanisation
