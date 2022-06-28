@@ -1,3 +1,5 @@
+<div style="font-family: Noto Sans;">
+
 The following screenshot is from a catalog search of bibliographic records in a Voyager install. The same issues can be seen on other platforms.
 
 ![Malformed Vietnamese catalog entry](https://raw.githubusercontent.com/enabling-languages/library-i18n/main/documents/img/malformed_vietnamese_in_catalog.png)
@@ -46,3 +48,5 @@ There are two potential problems that can be observed in bibliographic data conv
 2. The diacritics, as a group, are repositioned after the base character, but the relative order of the diacritics to the base character remains the same, i.e. the characters are not reordered according to Unicode. This would yield __Hué̂, đi sản & cuộc só̂ng__.
 
 Both 1 and 2 can occur from faulty MARC-8 to Unicode conversions.
+
+</div>
