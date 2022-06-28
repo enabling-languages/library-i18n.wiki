@@ -1,8 +1,6 @@
-<div style="font-family: Noto Sans;">
+The following screenshot is from a catalogue search of bibliographic records in a Voyager install. The same issues can be seen on other platforms.
 
-The following screenshot is from a catalog search of bibliographic records in a Voyager install. The same issues can be seen on other platforms.
-
-![Malformed Vietnamese catalog entry](https://raw.githubusercontent.com/enabling-languages/library-i18n/main/documents/img/malformed_vietnamese_in_catalog.png)
+![Malformed Vietnamese catalogue entry](https://raw.githubusercontent.com/enabling-languages/library-i18n/main/documents/img/malformed_vietnamese_in_catalog.png)
 
 The stacking diacritics that interact typographically are inverted. By interacting typographically, I mean that both diacritics belong to the same combining class and are positioned in the same region with respect to the base character, the vowel in this instance.
 
@@ -23,7 +21,7 @@ The impact of the relative positioning of diacritics with respect to base charac
             <td style="font-size: 24px !important;">e&#x0302;&#x0301;</td>
             <td>U+0065 U+0302 U+0301 (e&#x0302;&#x0301;)</td>
             <td>U+0065 U+0301 U+0302 (e&#x0301;&#x0302;)</td>
-            <td>They have the same combining class. Do interact typographically, order matters. They are not canonically equivalent. For the Vietnamese column two is correct, column 3 is wrong.</td>
+            <td>They have the same combining class. Do interact typographically, order matters. They are not canonically equivalent. For the Vietnamese, column two is correct, column 3 is wrong.</td>
         </tr>
         <tr>
             <td style="font-size: 2.0em">e&#x0323;&#x0302;</td>
@@ -40,7 +38,7 @@ In MARC-8 there are two important differences with diacritics when compared to U
 
 Conversion of MARC-8 to Unicode not only requires conversion of the byte sequences from MARC-8 to UTF-8, but also requires repositioning the diacritics after the base character and then the relative reordering of the diacritics.
 
-It is important to not that it is critical to get the reordering of the following characters correct: ằ, ắ, ẵ, ẳ, ầ, ấ, ẫ, ẩ, ề, ế, ễ, ể, ồ, ố, ỗ, and ổ. These are the Vietnamese characters that have stacked diacritics that share the same combining class, and where relative positioning of the diacritics __must__ be correct.
+It is important to note that it is critical to get the reordering of the following characters correct: ằ, ắ, ẵ, ẳ, ầ, ấ, ẫ, ẩ, ề, ế, ễ, ể, ồ, ố, ỗ, and ổ. These are the Vietnamese characters that have stacked diacritics that share the same combining class, and where relative positioning of the diacritics __must__ be correct.
 
 There are two potential problems that can be observed in bibliographic data converted from MARC-8 to Unicode:
 
