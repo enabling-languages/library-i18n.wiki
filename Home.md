@@ -1,4 +1,4 @@
-This page acts as an index to docuemnts in the wiki and notebooks in the code repository. There is a page in the wiki dedicated to additional [resources](Resources.md).
+This page acts as an index to documents in the wiki and notebooks in the code repository. There is a page in the wiki dedicated to additional [resources](https://github.com/enabling-languages/library-i18n/wiki/Resources).
 
 ## Internationalisation
 
@@ -9,6 +9,6 @@ This page acts as an index to docuemnts in the wiki and notebooks in the code re
 
 ## Romanisation
 
-* [Alif and Ayn representation in the ALA LC Romanization Tables](https://github.com/enabling-languages/library-i18n/wiki/Alif-and-Ayn-representation-in-the-ALA-LC-Romanization-Tables)
+* [Alif and Ayn representation in the ALA LC romanisation tables](https://github.com/enabling-languages/library-i18n/wiki/Alif-and-Ayn-representation-in-the-ALA-LC-Romanization-Tables)
 * [Encoding issues in Lao and Thai romanisation](https://github.com/enabling-languages/library-i18n/wiki/Encoding-issues-in-Thai-and-Lao-romanisation) (Under development)
 * Slide deck: [Reflections &ndash; romanisation tables and versioning](https://enabling-languages.github.io/library-i18n/p/rom-versioning.html)
