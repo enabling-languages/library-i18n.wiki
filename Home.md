@@ -1,14 +1,14 @@
-## Internationalisation issues
+This page acts as an index to docuemnts in the wiki and notebooks in the code repository. There is a page in the wiki dedicated to additional [resources](Resources.md).
 
-* [BABEL final report](https://www.loc.gov/aba/pcc/taskgroup/BABEL-Final-Report.docx)
+## Internationalisation
+
 * [I18n cheatsheet](https://github.com/enabling-languages/library-i18n/wiki/Internationalisation-cheatsheet:-MARC21-bibliographic-records-and-HTML5)
 * [Malformed Vietnamese text in records](https://github.com/enabling-languages/library-i18n/wiki/Malformed-Vietnamese-text-in-records)
 * Slide deck: [Internationalisation and libraries](https://enabling-languages.github.io/library-i18n/p/i18n-bibliographic-data.html)
 * [Unicode normalisation and MARC21](https://github.com/enabling-languages/library-i18n/blob/main/notebooks/normalization.ipynb) (Under development)
 
+## Romanisation
 
-## Unpacking romanisation
-
-* [Alif and Ayn representation in the ALA LC Romanization Tables]( https://github.com/enabling-languages/library-i18n/wiki/Alif-and-Ayn-representation-in-the-ALA-LC-Romanization-Tables)
+* [Alif and Ayn representation in the ALA LC Romanization Tables](https://github.com/enabling-languages/library-i18n/wiki/Alif-and-Ayn-representation-in-the-ALA-LC-Romanization-Tables)
 * [Encoding issues in Lao and Thai romanisation](https://github.com/enabling-languages/library-i18n/wiki/Encoding-issues-in-Thai-and-Lao-romanisation) (Under development)
 * Slide deck: [Reflections &ndash; romanisation tables and versioning](https://enabling-languages.github.io/library-i18n/p/rom-versioning.html)
