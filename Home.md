@@ -1,9 +1,11 @@
 ## Internationalisation issues
 
+* [BABEL final report](https://www.loc.gov/aba/pcc/taskgroup/BABEL-Final-Report.docx)
 * [I18n cheatsheet](https://github.com/enabling-languages/library-i18n/wiki/Internationalisation-cheatsheet:-MARC21-bibliographic-records-and-HTML5)
 * [Malformed Vietnamese text in records](https://github.com/enabling-languages/library-i18n/wiki/Malformed-Vietnamese-text-in-records)
 * Slide deck: [Internationalisation and libraries](https://enabling-languages.github.io/library-i18n/p/i18n-bibliographic-data.html)
 * [Unicode normalisation and MARC21](https://github.com/enabling-languages/library-i18n/blob/main/notebooks/normalization.ipynb) (Under development)
+
 
 ## Unpacking romanisation
 
