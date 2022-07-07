@@ -11,4 +11,5 @@ This page acts as an index to documents in the wiki and notebooks in the code re
 
 * [Alif and Ayn representation in the ALA LC romanisation tables](https://github.com/enabling-languages/library-i18n/wiki/Alif-and-Ayn-representation-in-the-ALA-LC-Romanization-Tables)
 * [Encoding issues in Lao and Thai romanisation](https://github.com/enabling-languages/library-i18n/wiki/Encoding-issues-in-Thai-and-Lao-romanisation) (Under development)
+* Unpacking Cyrillic romanisation encoding issues
 * Slide deck: [Reflections &ndash; romanisation tables and versioning](https://enabling-languages.github.io/library-i18n/p/rom-versioning.html)
