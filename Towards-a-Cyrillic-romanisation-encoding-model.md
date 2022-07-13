@@ -1,4 +1,4 @@
-# Cyrillic romanisation encoding model
+# Towards a Cyrillic romanisation encoding model
 
 The ALA-LC Cyrillic romanisation tables make use of non-spacing ligature ties in the romanisation of a range of Cyrillic characters. MARC-8 Extended Latin (ANSEL) character repertoire used two diacritics, one of each letter, to display the ligature ties. The Unicode standard contains two equivalent non-spacing characters: __Combining Ligature Left Half (U+FE20)__ and __Combining Ligature Right Half (U+FE21)__. Unicode also has a double width non-spacing mark, __Combining Double Inverted Breve (U+0361)__.
 
