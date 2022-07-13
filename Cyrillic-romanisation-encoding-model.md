@@ -135,3 +135,7 @@ Most instances of ligature ties in the Non-Slavic table are the simple instances
 </table>
 
 To apply a combining diacritic stacked above the combining double diacritic, it is necessary to use the __Combining Grapheme Joiner (CGJ) U+034F__.
+
+---
+
+<a rel="license" href="http://creativecommons.org/licenses/by/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</a>.
