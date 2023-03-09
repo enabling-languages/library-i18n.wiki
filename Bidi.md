@@ -6,5 +6,6 @@
 
 * [Unicode Bidirectional Algorithm basics](https://www.w3.org/International/articles/inline-bidi-markup/uba-basics)
 * [Strings and bidi](https://www.w3.org/International/articles/strings-and-bidi/index.en.html)
+* [Strings on the Web: Language and Direction Metadata](https://w3c.github.io/string-meta/)
 
 _[Various articles on text direction](https://www.w3.org/International/articlelist#direction)_
