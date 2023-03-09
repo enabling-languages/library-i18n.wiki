@@ -1,0 +1,10 @@
+# Resources on the Unicode Bidirectional Algorithm
+
+* [Unicode Bidirectional Algorithm](https://unicode.org/reports/tr9/) (Standard Annex #9)
+
+## W3C I18N WG articles
+
+* [Unicode Bidirectional Algorithm basics](https://www.w3.org/International/articles/inline-bidi-markup/uba-basics)
+* [Strings and bidi](https://www.w3.org/International/articles/strings-and-bidi/index.en.html)
+
+_[Various articles on text direction](https://www.w3.org/International/articlelist#direction)_
