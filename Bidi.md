@@ -9,3 +9,10 @@
 * [Strings on the Web: Language and Direction Metadata](https://w3c.github.io/string-meta/)
 
 _[Various articles on text direction](https://www.w3.org/International/articlelist#direction)_
+
+## RDF
+
+* RDF 1.2 Concepts and Abstract Syntax (Editor's draft)
+  * [Literals](https://w3c.github.io/rdf-concepts/spec/#section-Graph-Literal)
+  * [Internationalization Considerations](https://w3c.github.io/rdf-concepts/spec/#internationalization)
+* JSON 1.2
