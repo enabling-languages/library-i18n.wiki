@@ -12,7 +12,10 @@ _[Various articles on text direction](https://www.w3.org/International/articleli
 
 ## RDF
 
-* RDF 1.2 Concepts and Abstract Syntax (Editor's draft)
-  * [Literals](https://w3c.github.io/rdf-concepts/spec/#section-Graph-Literal)
-  * [Internationalization Considerations](https://w3c.github.io/rdf-concepts/spec/#internationalization)
-* JSON 1.2
+* [Discussion on direction in RDF 1.2 Concepts and Abstract Syntax spec](https://github.com/w3c/rdf-concepts/issues/9)
+* [Discussion on direction in RDF 1.2 Data Model spec](https://github.com/rdfjs/data-model-spec/issues/172)
+* Specifications:
+  * RDF 1.2 Concepts and Abstract Syntax (Editor's draft)
+    * [Literals](https://w3c.github.io/rdf-concepts/spec/#section-Graph-Literal)
+    * [Internationalization Considerations](https://w3c.github.io/rdf-concepts/spec/#internationalization)
+  * JSON 1.2
