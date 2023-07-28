@@ -1,6 +1,6 @@
 ## Left half ring below vs ogonek
 
-Recently, I have been spending more and more time working with Lao and Thai bibliographic records. While exploring the data, it became apparent that there were divergent cataloguing practices relating to the Thai and Lao vowels that were romanised using either ǫ (o with ogonek) or o̜ (o with combining Left Half Ring below):
+There are divergent cataloguing practices relating to the Thai and Lao vowels that were romanised using either ǫ (o with ogonek) or o̜ (o with combining Left Half Ring below):
 
 <table>
 <thead>
@@ -39,7 +39,7 @@ Recently, I have been spending more and more time working with Lao and Thai bibl
 </tbody>
 </table>
 
-I was curious about the divergent practice. There is limited information published about the history of the ALA-LC Romanisation tables.
+There is limited information published about the history of the ALA-LC Romanisation tables.
 
 ### 1997 romanisation tables
 
@@ -53,7 +53,7 @@ The 1997 also includes a table giving the MARC-8 byte sequences of extended Lati
 
 <img src="https://raw.githubusercontent.com/enabling-languages/library-i18n/main/documents/img/lao-1997-2.png" alt="Segment of Lao Romanization table 1997; special charcaters" style="margin-left:auto; margin-right:auto; border: 2px solid black"/>
 
-While the table uses `F1`, the MARC-8 special characters table indicates that `F8` should be used.
+While the romanisation table uses `F1`, the MARC-8 special characters table indicates that `F8` should be used.
 
 MARC-8 ANSEL `F8` (RIGHT CEDILLA) byte equates to the Unicode codepoint `031C` (COMBINING LEFT HALF RING BELOW), while the MARC-8 ANSEL byte `F1` (RIGHT HOOK, OGONEK) equates to Unicode codepoint `0328` (COMBINING OGONEK).
 
@@ -65,7 +65,7 @@ The relevant section of the 2012 romanisation table:
 
 Likewise, the 2012 table uses ǫ (LATIN SMALL LETTER O WITH OGONEK) and ǭ (LATIN SMALL LETTER O WITH OGONEK AND MACRON) for Lao romanisation.
 
-The MARC-8 information, was script out of the 2012 table, as it was with other existing romanisation tables, leaving cataloguers to infer the character to be used from the glyph used in the table.
+The MARC-8 information, was striped out of the 2012 table, as it was with other existing romanisation tables, leaving cataloguers to infer the character to be used from the glyph used in the table.
 
 It appears that some cataloguers and institutions continue to use U+031C, while other cataloguers, based on the 2012 table, use U+0328.
 
