@@ -27,6 +27,58 @@ __literal value:__
 
 __Literal term equality:__
 
+## N-Quads, N-Triples, TriG and Turtle
+
+N-Quad, N-Triples, TriG and Turtle [RDF literals] can contain a LANG_DIR terminal matching a language tag and an optional base direction.
+
+The language tag is preceded by an __at sign__, `@`, and if it includes a base direction, the language tag and base direction are separated by `--`.
+
+Where:
+
+```EBNF
+LANG_DIR ::= '@' [a-zA-Z]+ ('-' [a-zA-Z0-9]+)* ('--' [a-zA-Z]+)?
+```
+
+In RDF 1.1 a LANGTAG terminal was used instead which only allowed the language tag to be specified, and not the direction.
+
+## RDF XML syntax
+
+On the other hand, An RDF file in XML uses the `xml:lang` attribute to [specify the language](https://w3c.github.io/rdf-xml/spec/#section-Syntax-languages).
+
+Compare [N-Triples file](https://www.w3.org/TR/2004/REC-rdf-syntax-grammar-20040210/example08.nt):
+
+```nt
+<http://www.w3.org/TR/rdf-syntax-grammar> <http://purl.org/dc/elements/1.1/title> "RDF/XML Syntax Specification (Revised)" .
+<http://www.w3.org/TR/rdf-syntax-grammar> <http://purl.org/dc/elements/1.1/title> "RDF/XML Syntax Specification (Revised)"@en .
+<http://www.w3.org/TR/rdf-syntax-grammar> <http://purl.org/dc/elements/1.1/title> "RDF/XML Syntax Specification (Revised)"@en-us .
+<http://example.org/buecher/baum> <http://purl.org/dc/elements/1.1/title> "Der Baum"@de .
+<http://example.org/buecher/baum> <http://purl.org/dc/elements/1.1/description> "Das Buch ist au\u00DFergew\u00F6hnlich"@de .
+<http://example.org/buecher/baum> <http://purl.org/dc/elements/1.1/title> "The Tree"@en .
+```
+
+to the corresponding file in [XML file](https://www.w3.org/TR/2004/REC-rdf-syntax-grammar-20040210/example08.rdf):
+
+```xml
+<rdf:RDF>
+    <rdf:Description rdf:about="http://www.w3.org/TR/rdf-syntax-grammar">
+        <dc:title>RDF/XML Syntax Specification (Revised)</dc:title>
+        <dc:title xml:lang="en">RDF/XML Syntax Specification (Revised)</dc:title>
+        <dc:title xml:lang="en-US">RDF/XML Syntax Specification (Revised)</dc:title>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://example.org/buecher/baum" xml:lang="de">
+        <dc:title>Der Baum</dc:title>
+        <dc:description>Das Buch ist außergewöhnlich</dc:description>
+        <dc:title xml:lang="en">The Tree</dc:title>
+    </rdf:Description>
+</rdf:RDF>
+```
+
+There is no mechanism in XML to indicate the direction of the contents of an XML element, nor does the RDF 1.2 XML syntax address direction.
+
 ## Resources
 
-1. [RDF 1.2 Concepts and Abstract Syntax](https://w3c.github.io/rdf-concepts/spec/)
+* [Strings on the Web: Language and Direction Metadata](https://w3c.github.io/string-meta/)
+* [Base direction](https://github.com/w3c/rdf-concepts/issues/9) #9
+* [Add base direction as a fourth element of literals](https://github.com/w3c/rdf-concepts/pull/48) #48
+* [Adequacy of base direction](https://github.com/w3c/rdf-concepts/issues/61) #61
+* [Reconsider bidi tags?](https://github.com/w3c/rdf-concepts/issues/79) #79
