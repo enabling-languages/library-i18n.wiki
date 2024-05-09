@@ -1,10 +1,14 @@
 # RDF 1.2: Internationalisation overview
 
-__*Based on current editor drafts*__
+<p align="center"><i class="status" style="color: red;">DRAFT</i></p>
+
+*Based on information in current RDF 1.2 editor drafts.*
 
 ## Overview
 
-An [RDF string](https://w3c.github.io/rdf-concepts/spec/#rdf-strings) is defined as "zero or more Unicode code points which are Unicode scalar values". Two RDF strings are considered identical if the consist of the same sequence of codepoints, i.e. a *case sensitive match* without canonical equivalence.
+An [RDF string](https://w3c.github.io/rdf-concepts/spec/#rdf-strings) is defined as "zero or more Unicode code points which are Unicode scalar values". Most RDF syntaxes require UTF-8 encoded Unicode strings, and use C style Unicode escapes `\uHHHH` or `\UHHHHHHHH`, where `H` is a hexadecimal digit. In theory, RDFXML can support additional encodings. 
+
+Two RDF strings are considered identical if the consist of the same sequence of codepoints, i.e. a *case sensitive match* without canonical equivalence.
 
 Since canonical equivalence isn't considered within the context of strings being identical, normalisation will need to be considered at the point of generation and ingestion.
 
@@ -22,6 +26,8 @@ The concept of *directional language-tagged string* is new to RDF 1.2, where a l
 Since direction is the overall direction of a string, care needs to be given to strings that contain more than one directional run.
 
 The _base direction_ can be used to indicate the [initial text direction](https://w3c.github.io/rdf-concepts/spec/#section-text-direction) of text when converted to a markup language supporting rendering of bidirectional text.
+
+Bibliographic and authorities records use ISO-639-2/B to document language metadata, including the language of cataloguing, and the language of the resource. Potentially ISO-639-3 may be used for language metadata. Which would mean that *Bibframe* would be supporting two separate language tagging conventions: ISO-639-2/B or ISO-639-3 for metadata and BCP47 for language tagged literals.
 
 __literal value:__
 
@@ -41,7 +47,7 @@ LANG_DIR ::= '@' [a-zA-Z]+ ('-' [a-zA-Z0-9]+)* ('--' [a-zA-Z]+)?
 
 In RDF 1.1 a LANGTAG terminal was used instead which only allowed the language tag to be specified, and not the direction.
 
-## RDF XML syntax
+## RDFXML syntax
 
 On the other hand, An RDF file in XML uses the `xml:lang` attribute to [specify the language](https://w3c.github.io/rdf-xml/spec/#section-Syntax-languages).
 
@@ -74,6 +80,8 @@ to the corresponding file in [XML file](https://www.w3.org/TR/2004/REC-rdf-synta
 ```
 
 There is no mechanism in XML to indicate the direction of the contents of an XML element, nor does the RDF 1.2 XML syntax address direction.
+
+Although, the *W3C Best Practices for XML Internationalization*, [Best Practice 2](https://www.w3.org/TR/xml-i18n-bp/#DevDir) provides guidance on defining markup to specify [text direction](https://www.w3.org/TR/2007/REC-its-20070403/#directionality), utilising [its:dir](https://www.w3.org/TR/2007/REC-its-20070403/#att.dir) attribute and [its:dirRule](https://www.w3.org/TR/2007/REC-its-20070403/#dirRule) element to specify directional markup. Although, it would need to be updated to include the more recent *bidirectional isolation*.
 
 ## Resources
 
